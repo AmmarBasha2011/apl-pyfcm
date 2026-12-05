@@ -1,0 +1,20 @@
+{
+  "name": "pyfcm",
+  "package": "pyfcm",
+  "version": "1.0.0",
+  "title": "مكتبة pyfcm — مكتبة pyfcm للغة APL للغة APL",
+  "description": "مكتبة pyfcm للغة APL. كلمات عربية للغة APL تلف حزمة pyfcm.",
+  "entry": "pyfcm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyfcm"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyfcm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyfcm"
+}
